@@ -1,0 +1,9 @@
+{
+  "name": "weatherstation-station-io",
+  "version": "1.0.0",
+  "build": {
+    "srcDir": ".",
+    "includeDir": ".",
+    "flags": ["-I ../../include"]
+  }
+}

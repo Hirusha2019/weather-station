@@ -1,0 +1,7 @@
+{
+  "name": "FirebaseSync",
+  "version": "1.0.0",
+  "description": "Firebase Realtime Database REST bridge for the weather station",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
